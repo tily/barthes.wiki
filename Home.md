@@ -2,9 +2,7 @@ Welcome to the barthes wiki!
 
 ## brainstorming
 
-* コンセプトは「API テストシナリオテスト」
-* データ駆動 (ミニマムな JSON データ)
-* レスポンス形式 (XML, JSON)
+* コンセプトは「シナリオテストランナー」
 * 用語どうする？
   * rspec っぽい describe/context/it/before/after
     * こっちで
@@ -16,3 +14,6 @@ Welcome to the barthes wiki!
   * pause, start, 途中からスタート
   * 特定のシナリオだけプレイ
 * rspec のマッチャだけ使いたい
+* 下記は別プロジェクト
+  * データ駆動 (ミニマムな JSON データ)
+  * レスポンス形式 (XML, JSON)
