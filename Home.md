@@ -6,7 +6,8 @@ Welcome to the barthes wiki!
 * データ駆動 (ミニマムな JSON データ)
 * レスポンス形式 (XML, JSON)
 * 用語どうする？
-  * rspec っぽい describe/context/it
+  * rspec っぽい describe/context/it/before/after
+    * こっちで
   * cucumber っぽい feature/scenario/given/then/when
 * 言語内 DSL
 * reporter とかめんどそう
