@@ -7,6 +7,9 @@ Welcome to the barthes wiki!
   * rspec っぽい describe/context/it/before/after
     * こっちで
   * cucumber っぽい feature/scenario/given/then/when
+* rspec の問題
+  * シナリオテストは失敗したら途中で止まってほしいけど、rspec のテストを途中でとめるためには it の中に書くことになってゴチャゴチャしてしまう
+  * 「1 続きのテストです」というのを DSL で表現できるとよい。scenario?
 * 言語内 DSL
 * it 間のデータの受け渡し
 * 途中から実行した場合でも、前のテストの値を引き継げる
