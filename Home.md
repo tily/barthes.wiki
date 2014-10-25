@@ -8,6 +8,8 @@ Welcome to the barthes wiki!
     * こっちで
   * cucumber っぽい feature/scenario/given/then/when
 * 言語内 DSL
+* it 間のデータの受け渡し
+* 途中から実行した場合でも、前のテストの値を引き継げる
 * reporter とかめんどそう
 * junit 形式でテスト結果を出力したい
 * プレイヤーのようなインタフェース
