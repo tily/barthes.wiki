@@ -15,3 +15,4 @@ Welcome to the barthes wiki!
 * プレイヤーのようなインタフェース
   * pause, start, 途中からスタート
   * 特定のシナリオだけプレイ
+* rspec のマッチャだけ使いたい
