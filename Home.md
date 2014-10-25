@@ -11,3 +11,6 @@ Welcome to the barthes wiki!
 * 言語内 DSL
 * reporter とかめんどそう
 * junit 形式でテスト結果を出力したい
+* プレイヤーのようなインタフェース
+  * pause, start, 途中からスタート
+  * 特定のシナリオだけプレイ
