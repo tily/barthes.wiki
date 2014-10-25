@@ -8,7 +8,8 @@ Welcome to the barthes wiki!
   * cucumber っぽい feature/scenario/given/then/when
     * feature と scenario だけ採用したい
       * トップレベルが feature
-      * feature の中に scenario を含むことができ、scenerio は scenario または
+      * feature の中に scenario を含むことができ、scenerio は scenario または it を含むことができる
+        * it は rspec っぽいので何か別の用語を考えたい
 * rspec の問題
   * シナリオテストは失敗したら途中で止まってほしいけど、rspec のテストを途中でとめるためには it の中に書くことになってゴチャゴチャしてしまう
   * 「1 続きのテストです」というのを DSL で表現できるとよい。scenario?
