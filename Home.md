@@ -4,7 +4,8 @@
 
 ## インストール
 
-ruby + rubygems が必要です。おそらく ruby 1.9.3 以上ならだいたい動くと思われます。
+あらかじめ ruby + rubygems をインストールしておく必要があります。
+おそらく ruby 1.9.3 以上ならだいたい動くと思われます。
 
 <pre>
 gem install barthes
