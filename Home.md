@@ -26,3 +26,4 @@ gem install barthes
 ### TODO
 
 * 途中から再開させる機能
+* 複数の env を指定できるようにする機能
