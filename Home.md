@@ -4,7 +4,9 @@
 
 ## インストール
 
+<pre>
 gem install barthes
+</pre>
 
 ## 使い方
 
