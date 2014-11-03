@@ -22,6 +22,8 @@
 gem install barthes
 </pre>
 
+windows で使うなら cygwin がおすすめです (テスト結果の緑/赤の色を出力するため)。
+
 ## 使い方
 
 ### 定数の参照
