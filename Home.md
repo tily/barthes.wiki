@@ -20,6 +20,8 @@
 ### TODO
 
 * 優先度高
+  * before_*, after_* フックから num 引数をとる (json 自体に含めるようにしたい)
+  * 失敗しても最後まで skipped で実行する --all オプション (必要？)
   * ほんとに expectations でいいか？
   * or 表現
   * あらかじめ番号を最後まで数えるように
@@ -30,3 +32,4 @@
 * 優先度低
   * json schema
   * テストのアサーションに strftime を埋め込めるように
+  * action/scenario へのタグづけ
