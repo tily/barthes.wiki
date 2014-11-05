@@ -31,8 +31,8 @@
   * テストのサマリー (成功数とか失敗数とか)
   * scenario にも env や expectations を指定できるようにしたい
   * 標準 HTTP クライアント (作れたらチュートリアルも書く)
-  * 日付形式文字列
 * 優先度低
   * json schema
-  * テストのアサーションに strftime を埋め込めるように
   * action/scenario へのタグづけ
+* 完了
+  * テストのアサーションに strftime を埋め込めるように
