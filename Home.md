@@ -25,7 +25,6 @@
   * ほんとに expectations でいいか？
   * or 表現
   * あらかじめ番号を最後まで数えるように
-  * action のステータスをちゃんとさせる (successful, failure, error, skipped)
   * to オプションがちゃんと動くようにする
   * ライブラリの読み込み
   * テストのサマリー (成功数とか失敗数とか)
@@ -35,4 +34,5 @@
   * json schema
   * action/scenario へのタグづけ
 * 完了
+  * action のステータスをちゃんとさせる (success, failure, error, skipped)
   * テストのアサーションに strftime を埋め込めるように
