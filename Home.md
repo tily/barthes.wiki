@@ -20,20 +20,20 @@
 ### TODO
 
 * 優先度高
-  * before_*, after_* フックから num 引数をとる (json 自体に含めるようにしたい)
   * 失敗しても最後まで skipped で実行する --all オプション (必要？)
-  * ほんとに expectations でいいか？
   * or 表現
   * ライブラリの読み込み
-  * テストのサマリー (成功数とか失敗数とか)
   * scenario にも env や expectations を指定できるようにしたい
   * 標準 HTTP クライアント (作れたらチュートリアルも書く)
 * 優先度低
   * json schema
   * action/scenario へのタグづけ
 * 保留
+  * ほんとに expectations でいいか？
   * あらかじめ番号を最後まで数えるように
 * 完了
+  * テストのサマリー (成功数とか失敗数とか)
+  * before_*, after_* フックから num 引数をとる (json 自体に含めるようにしたい)
   * to オプションがちゃんと動くようにする
   * action のステータスをちゃんとさせる (success, failure, error, skipped)
   * テストのアサーションに strftime を埋め込めるように
