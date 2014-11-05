@@ -24,8 +24,6 @@
   * 失敗しても最後まで skipped で実行する --all オプション (必要？)
   * ほんとに expectations でいいか？
   * or 表現
-  * あらかじめ番号を最後まで数えるように
-  * to オプションがちゃんと動くようにする
   * ライブラリの読み込み
   * テストのサマリー (成功数とか失敗数とか)
   * scenario にも env や expectations を指定できるようにしたい
@@ -33,6 +31,9 @@
 * 優先度低
   * json schema
   * action/scenario へのタグづけ
+* 保留
+  * あらかじめ番号を最後まで数えるように
 * 完了
+  * to オプションがちゃんと動くようにする
   * action のステータスをちゃんとさせる (success, failure, error, skipped)
   * テストのアサーションに strftime を埋め込めるように
