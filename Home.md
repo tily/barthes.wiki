@@ -23,7 +23,6 @@
   * or 表現
   * ライブラリの読み込み
   * scenario にも env や expectations を指定できるようにしたい
-  * 標準 HTTP クライアント (作れたらチュートリアルも書く)
   * テスト作成支援ツール
 * 優先度低
   * json schema
@@ -37,3 +36,4 @@
   * to オプションがちゃんと動くようにする
   * action のステータスをちゃんとさせる (success, failure, error, skipped)
   * テストのアサーションに strftime を埋め込めるように
+  * 標準 HTTP クライアント (作れたらチュートリアルも書く)
