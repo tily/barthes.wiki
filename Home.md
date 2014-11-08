@@ -24,6 +24,7 @@
   * ライブラリの読み込み
   * scenario にも env や expectations を指定できるようにしたい
   * テスト作成支援ツール
+  * NIFTYCloud のリポジトリに移管したい
 * 優先度低
   * json schema
   * action/scenario へのタグづけ
