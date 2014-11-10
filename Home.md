@@ -18,6 +18,7 @@
 ### TODO
 
 * 優先度高
+  * expectations 実装用の DSL
   * action 毎の実行時間の記録、および junit xml への反映
   * Ctrl-C 押下時の挙動
   * テストサマリーの数がおかしいことがある
