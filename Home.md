@@ -4,7 +4,8 @@
 
 ## こんな感じだ
 
-こんな感じで単純なシナリオテスト
+[Q3](http://tily.hatenablog.com/entry/2014/07/06/204013) という tily が開発した AWS SQS 互換のメッセージキューシステムのテストの例です。
+こんな感じで単純なシナリオテストを JSON で書けます。
 
 ```json
 ["feature", "Q3", [
@@ -38,7 +39,7 @@
         {
           "type": "xpath_value",
           "xpath": "ListQueuesResponse/ListQueuesResult/QueueUrl[1]",
-          "value": "http://q3-global.herokuapp.com/*/tily"
+          "value": "http://q3-global.herokuapp.com/*/tilytest"
         }
       ]
     }],
@@ -48,7 +49,7 @@
         "MessageBody": "hello barthes"
       },
       "env": {
-        "path": "/*/tily"
+        "path": "/*/tilytest"
       },
       "expectations": [
         {
@@ -84,8 +85,13 @@
 * テストコードの保守が面倒くさいので最小限に抑えたい
   * barthes なら基本は JSON を修正するだけ、どうしても必要なったら ruby コードを修正するという戦略をとれます
 
-## 長所
+## 長所・短所
 
-* テストに成功したときでも必要に応じてリクエスト/レスポンスの内容が閲覧できる
+* 長所
+　　* テストに成功したときでも必要に応じてリクエスト/レスポンスの内容が閲覧できる
+* 短所
+  * イベント駆動のテストには向いていない
 
 ## 目次
+
+* チュートリアル
