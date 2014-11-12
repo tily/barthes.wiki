@@ -76,6 +76,24 @@
 ]]
 ```
 
+こんな感じで実行できます。
+
+```bash
+# barthes -e example/q3_env.json example/q3_spec.json -q
+Q3
+        CreateQueue
+                #1 create queue with CreateQueue API
+                        result: success
+                #2 check if that queue is created with ListQueues API
+                        result: success
+                #3 send message to that queue with SendMessage API
+                        result: success
+                #4 receive message from that queue with ReceiveMessage API
+                        result: success
+--------------------------------------------------------------------------------
+all: 4, success: 4, failure: 0, error: 0, skipped: 0
+```
+
 ## こんな人向け
 
 * 受け入れテストを書きたいけど junit や rspec は単体テスト向けなので使いづらい
