@@ -4,13 +4,15 @@
 
 ## こんな感じだ
 
+こんな感じで単純なシナリオテスト
+
 ```json
 ["feature", "Q3", [
   ["scenario", "CreateQueue", [
     ["action", "create queue with CreateQueue API", {
       "params": {
         "Action": "CreateQueue",
-        "QueueName": "takeuchitest"
+        "QueueName": "tilytest"
       },
       "expectations": [
         {
@@ -20,7 +22,7 @@
         {
           "type": "xpath_value",
           "xpath": "//CreateQueueResponse/CreateQueueResult/QueueUrl",
-          "value": "http://q3-global.herokuapp.com/*/takeuchitest"
+          "value": "http://q3-global.herokuapp.com/*/tilytest"
         }
       ]
     }],
@@ -36,7 +38,7 @@
         {
           "type": "xpath_value",
           "xpath": "ListQueuesResponse/ListQueuesResult/QueueUrl[1]",
-          "value": "http://q3-global.herokuapp.com/*/takeuchitest"
+          "value": "http://q3-global.herokuapp.com/*/tily"
         }
       ]
     }],
@@ -46,7 +48,7 @@
         "MessageBody": "hello barthes"
       },
       "env": {
-        "path": "/*/takeuchitest"
+        "path": "/*/tily"
       },
       "expectations": [
         {
@@ -60,7 +62,7 @@
         "Action": "ReceiveMessage"
       },
       "env": {
-        "path": "/*/takeuchitest"
+        "path": "/*/tilytest"
       },
       "expectations": [
         {
