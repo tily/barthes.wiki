@@ -78,7 +78,7 @@
 
 こんな感じで実行できます。
 
-```bash
+```shell
 # barthes -e example/q3_env.json example/q3_spec.json -q
 Q3
         CreateQueue
