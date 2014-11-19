@@ -1,4 +1,5 @@
 * 優先度高
+  * 途中でキャッチできない例外 (?) が発生した場合に、barthes-cache.json がダンプされない
   * max_loop で途中で失敗させたい
   * expectations 実装用の DSL
   * action 毎の実行時間の記録、および junit xml への反映
