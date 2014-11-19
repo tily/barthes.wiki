@@ -1,4 +1,4 @@
-[[標準 HTTP クライアント]]の拡張版で、AWS 互換 API へアクセスするための認証処理が集約されています。
+[[クライアント_標準 HTTP クライアント]]の拡張版で、AWS 互換 API へアクセスするための認証処理が集約されています。
 内部的には https://github.com/tily/ace-client を利用しています。
 
 * Barthes::Client::AceQuery2
