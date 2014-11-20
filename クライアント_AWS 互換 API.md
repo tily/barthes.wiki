@@ -7,6 +7,11 @@
 
 ## 共通
 
+* access_key_id
+* secret_access_key
+* access_key_id_key
+* path
+* endpoint
 
 ## AceQuery2
 
