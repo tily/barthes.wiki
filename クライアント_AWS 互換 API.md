@@ -9,14 +9,31 @@
 
 (TODO: 必須・オプションの区別)
 
-* access_key_id
-* secret_access_key
-* access_key_id_key
-* path
-* endpoint
+* 必須
+  * endpoint
+  * access_key_id
+  * secret_access_key
+* オプション
+  * access_key_id_key
+  * path
+  * use_ssl
+  * response_format
+  * http_method
+  * timeout
+  * signature_method
 
 ## AceQuery2
 
 ## AceQuery3
 
+* オプション
+  * authorization_key
+  * authorization_prefix
+  * nonce
+
 ## AceQuery4
+
+* 必須
+  * service
+  * region
+  * host
