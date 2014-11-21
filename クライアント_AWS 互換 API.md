@@ -5,7 +5,9 @@
 * Barthes::Client::AceQuery3
 * Barthes::Client::AceQuery4
 
-## 共通
+## 共通環境変数
+
+(TODO: 必須・オプションの区別)
 
 * access_key_id
 * secret_access_key
