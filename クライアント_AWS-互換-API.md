@@ -23,11 +23,11 @@
 | authorization_prefix |認証情報を送る HTTP ヘッダの値に指定する接頭辞 (オプション、デフォルト=AWS3-HTTPS、AceQuery3 のみ) |
 | service              | サービス名 (AceQuery4 のみ) |
 | region               | リージョン名 (AceQuery4 のみ) |
-| host                 ||
-| nonce                ||
-| access_key_id_key    ||
-| use_ssl              ||
-| response_format      ||
-| http_method          ||
-| timeout              ||
-| headers              ||
+| host                 | ホスト名 (オプション、デフォルト=endpointに指定したもの、AceQuery2,AceQuery4 のみ) |
+| nonce                | nonce 文字列 (オプション、デフォルト=指定しない、AceQuery3 のみ) |
+| access_key_id_key    |アクセスキーIDを指定する際の文字列 (オプション、デフォルト=AWSAccessKeyId、AceQuery2,AceQuery3 のみ) |
+| use_ssl              |SSL を利用するか (オプション、デフォルト=true、全クラス共通) |
+| response_format      |フォーマット (オプション、デフォルト値=xml、全クラス共通、json も指定可能) |
+| http_method          |HTTP メソッド (オプション、デフォルト値=post、全クラス共通) |
+| timeout              |タイムアウト値 (オプション、デフォルト=指定しない、全クラス共通) |
+| headers              |追加リクエストヘッダ (オプション、デフォルト={}、AceQuery2,AceQuery4 のみ) |
