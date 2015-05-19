@@ -19,8 +19,8 @@
 | secret_access_key    |シークレットアクセスキー (必須) |
 | path                 |リクエストパス (オプション、デフォルト=/、全クラス共通) |
 | signature_method     |署名方式 (オプション、デフォルト=HmacSHA256、AceQuery2,AceQuery3 のみ) |
-| authorization_key    |認証情報を送る HTTP ヘッダ名 () |
-| authorization_prefix ||
+| authorization_key    |認証情報を送る HTTP ヘッダ名 (オプション、デフォルト=authorizaiton、AceQuery3 のみ) |
+| authorization_prefix |認証情報を送る HTTP ヘッダの値に指定する接頭辞 (オプション、デフォルト=AWS3-HTTPS、AceQuery3 のみ) |
 | service              | サービス名 (AceQuery4 のみ) |
 | region               | リージョン名 (AceQuery4 のみ) |
 | host                 ||
