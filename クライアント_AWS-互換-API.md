@@ -1,9 +1,12 @@
 [[クライアント_HTTP]]の拡張版で、AWS 互換 API へアクセスするための認証処理が集約されています。
 内部的には [ace-client](https://github.com/tily/ace-client) を利用しています。
 
-* Barthes::Client::AceQuery2
-* Barthes::Client::AceQuery3
-* Barthes::Client::AceQuery4
+| クラス名 | 説明 |
+|---------|------|
+| Barthes::Client::AceQuery2 | Signature 2 用クライアント |
+| Barthes::Client::AceQuery3 | Signature 3 用クライアント |
+| Barthes::Client::AceQuery4 | Signature 4 用クライアント |
+
 
 ## 環境変数
 
