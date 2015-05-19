@@ -13,21 +13,21 @@
 (TODO: 必須・オプションの区別)
 
 | キー名                | 説明 |
-|----------------------|-------|
-| authorization_key    ||
-| signature_method     ||
+|----------------------|------|
+| endpoint             |エンドポイント (必須、http(s):// を含まないもの) |
+| access_key_id        |アクセスキーID (必須) |
+| secret_access_key    |シークレットアクセスキー (必須) |
+| path                 |リクエストパス (オプション、デフォルト=/、全クラス共通) |
+| signature_method     |署名方式 (オプション、デフォルト=HmacSHA256、AceQuery2,AceQuery3 のみ) |
+| authorization_key    |認証情報を送る HTTP ヘッダ名 () |
 | authorization_prefix ||
 | service              | サービス名 (AceQuery4 のみ) |
 | region               | リージョン名 (AceQuery4 のみ) |
 | host                 ||
 | nonce                ||
 | access_key_id_key    ||
-| path                 ||
 | use_ssl              ||
-| endpoint             ||
 | response_format      ||
 | http_method          ||
-| access_key_id        ||
-| secret_access_key    ||
 | timeout              ||
 | headers              ||
